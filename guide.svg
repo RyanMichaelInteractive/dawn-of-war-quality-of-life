@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 178" width="1000" height="178" role="img" aria-labelledby="title"><title id="title">QUICK KEYS — Quality of Life Collection</title>
+<rect width="1000" height="178" fill="#101923" rx="12"/>
+<path stroke="#82E9CB" stroke-width="4" d="M26 22v19"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="42" y="37" fill="#82E9CB" font-weight="bold" font-size="16" letter-spacing="2">QUICK KEYS</text>
+<text x="975" y="37" text-anchor="end" fill="#B7C5D6" font-size="14" letter-spacing="2">RYAN MICHAEL INTERACTIVE</text>
+<path stroke="#344250" d="M25 58H975M210 76v80M403 76v80M597 76v80M790 76v80"/>
+<rect x="49" y="77" width="130" height="43" rx="8" fill="#1B303B" stroke="#416071"/>
+<text x="114" y="106" fill="#82E9CB" font-size="21" text-anchor="middle" font-weight="bold">Space</text><text x="114" y="147" text-anchor="middle" fill="#F6F8FC" font-size="19">Army</text>
+<rect x="242" y="77" width="130" height="43" rx="8" fill="#1B303B" stroke="#416071"/>
+<text x="307" y="106" fill="#82E9CB" font-size="21" text-anchor="middle" font-weight="bold">Shift + I</text><text x="307" y="147" text-anchor="middle" fill="#F6F8FC" font-size="19">Infantry</text>
+<rect x="435" y="77" width="130" height="43" rx="8" fill="#1B303B" stroke="#416071"/>
+<text x="500" y="106" fill="#82E9CB" font-size="21" text-anchor="middle" font-weight="bold">Shift + V</text><text x="500" y="147" text-anchor="middle" fill="#F6F8FC" font-size="19">Vehicles</text>
+<rect x="628" y="77" width="130" height="43" rx="8" fill="#1B303B" stroke="#416071"/>
+<text x="693" y="106" fill="#82E9CB" font-size="21" text-anchor="middle" font-weight="bold">Shift + R</text><text x="693" y="147" text-anchor="middle" fill="#F6F8FC" font-size="19">Reinforce</text>
+<rect x="821" y="77" width="130" height="43" rx="8" fill="#1B303B" stroke="#416071"/>
+<text x="886" y="106" fill="#82E9CB" font-size="21" text-anchor="middle" font-weight="bold">Shift + M</text><text x="886" y="147" text-anchor="middle" fill="#F6F8FC" font-size="19">Idle Necrons</text>
+</g></svg>
